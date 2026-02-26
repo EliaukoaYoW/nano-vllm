@@ -19,7 +19,13 @@ A lightweight vLLM implementation built from scratch.
 ## Installation
 
 ```bash
-pip install git+https://github.com/GeeeekExplorer/nano-vllm.git
+# pre-download uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# clone project
+git clone https://github.com/EliaukoaYoW/nano-vllm.git
+
+uv sync
 ```
 
 ## Model Download
