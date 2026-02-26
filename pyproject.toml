@@ -28,6 +28,3 @@ include = ["nanovllm*"]
 
 [tool.uv.extra-build-dependencies]
 flash-attn = ["torch"]
-
-[tool.uv]
-index-url = "https://pypi.tuna.tsinghua.edu.cn/simple"
