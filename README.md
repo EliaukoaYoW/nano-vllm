@@ -10,25 +10,26 @@
 
 A lightweight vLLM implementation built from scratch.
 
-## Key Features
+## 关键特性
 
 * 🚀 **Fast offline inference** - Comparable inference speeds to vLLM
 * 📖 **Readable codebase** - Clean implementation in ~ 1,200 lines of Python code
 * ⚡ **Optimization Suite** - Prefix caching, Tensor Parallelism, Torch compilation, CUDA graph, etc.
 
-## Installation
+## 安装
 
 ```bash
-# pre-download uv
+# 预下载 uv 
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-# clone project
+# 克隆项目
 git clone https://github.com/EliaukoaYoW/nano-vllm.git
 
+# 安装依赖
 uv sync
 ```
 
-## Model Download
+## 模型下载
 
 To download the model weights manually, use the following command:
 ```bash
@@ -37,7 +38,7 @@ huggingface-cli download --resume-download Qwen/Qwen3-0.6B \
   --local-dir-use-symlinks False
 ```
 
-## Quick Start
+## 启动
 
 See `example.py` for usage. The API mirrors vLLM's interface with minor differences in the `LLM.generate` method:
 ```python
@@ -49,7 +50,7 @@ outputs = llm.generate(prompts, sampling_params)
 outputs[0]["text"]
 ```
 
-## Benchmark
+## 评估
 
 See `bench.py` for benchmark.
 
@@ -65,8 +66,3 @@ See `bench.py` for benchmark.
 |----------------|-------------|----------|-----------------------|
 | vLLM           | 133,966     | 98.37    | 1361.84               |
 | Nano-vLLM      | 133,966     | 93.41    | 1434.13               |
-
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=GeeeekExplorer/nano-vllm&type=Date)](https://www.star-history.com/#GeeeekExplorer/nano-vllm&Date)
